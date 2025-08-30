@@ -1,4 +1,4 @@
-# SMSCLG Website
+# SMS Lucknow CLG Website
 
 A responsive multi-page college website built with **HTML, CSS, JavaScript, and Bootstrap**.  
 The project showcases college details including courses, faculty, events, and contact information.
