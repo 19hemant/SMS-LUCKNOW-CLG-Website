@@ -1,0 +1,3 @@
+# No backend dependencies required for this project
+# For serving with a local Python HTTP server, use:
+# python -m http.server
